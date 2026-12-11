@@ -2,13 +2,13 @@
 
 Parche de fans en español latinoamericano para el juego base en Steam para Windows de 64 bits. Puedes jugar sin DLC.
 
-[Descargar el parche (.zip)](https://github.com/AKUUMI/mystia-izakaya-es/releases/download/v1.0.0/Mystia-Espanol-Windows-x64.zip) · [Ver versiones](https://github.com/AKUUMI/mystia-izakaya-es/releases)
+[Descargar la actualización 1.0](https://github.com/AKUUMI/mystia-izakaya-es/releases/download/v1.0.0/Mystia-Actualizacion-1.0.zip) · [Ver versiones](https://github.com/AKUUMI/mystia-izakaya-es/releases)
 
 ## Cómo instalarlo
 
-1. Descarga **Mystia-Espanol-Windows-x64.zip** y cierra el juego si está abierto.
+1. Cierra el juego. Si es tu primera instalación, descarga el [ZIP base](https://github.com/AKUUMI/mystia-izakaya-es/releases/download/v1.0.0-beta.1/Mystia-Espanol-Windows-x64.zip) y la actualización 1.0. Si ya tenías la beta, descarga solo la actualización.
 2. En tu biblioteca de Steam, haz clic derecho en **Touhou Mystia’s Izakaya** y elige **Administrar → Explorar archivos locales**.
-3. Abre el ZIP y copia todo su contenido a la carpeta que abrió Steam. Comprueba que estos archivos queden juntos:
+3. Si es tu primera instalación, extrae el ZIP base en esa carpeta. Luego extrae la actualización 1.0 en el mismo lugar y acepta reemplazar el archivo del parche. Comprueba que estos archivos queden juntos:
 
    ~~~text
    Touhou Mystia Izakaya/
