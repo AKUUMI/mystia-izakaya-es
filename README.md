@@ -1,31 +1,59 @@
 # Touhou Mystia’s Izakaya en español
 
-Parche de traducción al español latinoamericano para el juego base de Touhou Mystia’s Izakaya. Preparado para Steam en Windows de 64 bits.
+Parche de fans en español latinoamericano para el juego base en Steam para Windows de 64 bits. Puedes jugar sin DLC.
 
-## Descarga e instalación
+[Descargar el parche (.zip)](https://github.com/AKUUMI/mystia-izakaya-es/releases/download/v1.0.0/Mystia-Espanol-Windows-x64.zip) · [Ver versiones](https://github.com/AKUUMI/mystia-izakaya-es/releases)
 
-1. Descarga `Mystia-Espanol-Windows-x64.zip` desde [Releases](https://github.com/AKUUMI/mystia-izakaya-es/releases/tag/v1.0.0-beta.1).
-2. Cierra el juego. En Steam, abre **Administrar → Explorar archivos locales**.
-3. Extrae el contenido del ZIP en esa carpeta. `winhttp.dll` y `BepInEx` deben quedar junto a `Touhou Mystia Izakaya.exe`.
-4. Abre el juego desde Steam. El parche ya incluye BepInEx.
+## Cómo instalarlo
+
+1. Descarga **Mystia-Espanol-Windows-x64.zip** y cierra el juego si está abierto.
+2. En tu biblioteca de Steam, haz clic derecho en **Touhou Mystia’s Izakaya** y elige **Administrar → Explorar archivos locales**.
+3. Abre el ZIP y copia todo su contenido a la carpeta que abrió Steam. Comprueba que estos archivos queden juntos:
+
+   ~~~text
+   Touhou Mystia Izakaya/
+   ├── Touhou Mystia Izakaya.exe
+   ├── BepInEx/
+   ├── dotnet/
+   ├── doorstop_config.ini
+   └── winhttp.dll
+   ~~~
+
+4. Abre el juego desde Steam y espera el menú en español. Probé el parche con el idioma del juego en **English**.
+
+## Qué pasa la primera vez que lo abres
+
+El parche ya trae la traducción y BepInEx. En el primer arranque, BepInEx necesita conexión a internet para descargar un ZIP con las bibliotecas de Unity para este juego (Unity 2021.3.28f1). La descarga viene de **unity.bepinex.dev** y se descomprime en `BepInEx/unity-libs`. Después prepara archivos de compatibilidad en tu PC y los guarda en `BepInEx/interop`. Eso puede demorar la primera apertura. Los siguientes arranques normalmente reutilizan esos archivos.
+
+## Cómo quitar el parche
+
+1. Cierra el juego y abre su carpeta desde Steam con **Administrar → Explorar archivos locales**.
+2. Si instalaste el parche sobre el juego sin otros mods, mueve `winhttp.dll` fuera de esa carpeta. Puedes devolverlo a su sitio para volver a activar el parche.
+3. Para retirar también el resto, quita `BepInEx`, `dotnet`, `doorstop_config.ini`, `.doorstop_version` y el `changelog.txt` de BepInEx, siempre que hayan llegado con este ZIP. Si ya usabas BepInEx con otros mods, conserva los archivos compartidos y quita solo `BepInEx/MystiaEsp` y `BepInEx/plugins/MystiaEsp.dll`.
+4. Abre el juego desde Steam. Las partidas se guardan en otra carpeta y estos pasos no las borran.
 
 ## Qué traduce
 
-La historia principal y sus finales, las misiones secundarias, los diálogos de afinidad y clientes, los menús, los tutoriales, el periódico, las descripciones de objetos y las pruebas de Hakugyokurou.
-
-Los nombres de personajes, lugares, ingredientes y recetas se conservan tal como aparecen en el juego. El parche cubre el juego base y se puede usar sin DLC.
+La historia principal y sus finales, las misiones secundarias, los diálogos de afinidad y de clientes, los menús, los tutoriales, el periódico, las descripciones de objetos y las pruebas de Hakugyokurou. Los nombres de personajes, lugares, ingredientes y recetas se conservan como aparecen en el juego.
 
 Conforme vaya comprando los DLC, iré traduciéndolos y publicando las actualizaciones en este repositorio.
 
-## Estado
+## Un ejemplo del inicio
 
-La traducción está integrada y validada en los archivos del parche. Falta probar el ZIP en una instalación limpia y revisar los textos de principio a fin en una partida completa.
+**Inglés:** “I heard that the human kids' teacher is also a youkai. If that's true, then we should be able to attend, right?”
 
-Si encuentras una frase en inglés, un texto cortado o una traducción rara, abre un **Issue** con una captura y cuéntanos dónde apareció.
+**Español:** «Oí que la maestra de los niños humanos también es un youkai. Si es cierto, nosotros también podemos ir a clases, ¿no?»
+
+## Qué cambió en la 1.0
+
+Reinstalé el juego desde cero en Steam para Windows y extraje el mismo ZIP que está en Releases. Tras la preparación inicial, comprobé que el menú principal apareció en español y que el parche volvió a cargar en el segundo arranque. También comparé la partida local y la copia de Steam con sus respaldos y ambas coincidieron. Queda pendiente revisar los textos de principio a fin en una partida completa.
+
+Probé el arranque de la beta en una instalación limpia y comprobé las tres fichas con la versión corregida. Todavía me falta revisar una partida completa de principio a fin.
+
+Si ves un texto en inglés, una frase cortada o algo que suena raro, cuéntame en qué parte apareció. Si puedes, adjunta una captura. [Reportar un problema](https://github.com/AKUUMI/mystia-izakaya-es/issues/new)
 
 ## Créditos
 
 Traducción y revisión por [AKUMI](https://github.com/AKUUMI).
 
 El parche utiliza [BepInEx](https://github.com/BepInEx/BepInEx). Touhou Mystia’s Izakaya y Touhou Project pertenecen a sus respectivos creadores.
-
